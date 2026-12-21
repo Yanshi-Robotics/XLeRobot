@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>XLeRobot Digital Sprite · NERV 2.0 S0</title>
+  <style>
+    :root {
+      --bg: #080c12;
+      --panel: #101722;
+      --border: #1e2d42;
+      --cyan: #38e8ff;
+      --amber: #ffb020;
+      --red: #ff2e4c;
+      --red-dark: #990f24;
+      --green: #2ee59d;
+      --text: #e8f1fa;
+      --muted: #7f95b0;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: radial-gradient(circle at 50% 20%, #101d2e 0%, var(--bg) 72%);
+      color: var(--text);
+      font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 12px;
+      gap: 14px;
+    }
+
+    body.estop-mode {
+      background: radial-gradient(circle at 50% 20%, #3a0812 0%, #140407 72%);
+    }
+
+    .layout {
+      width: 100%;
+      max-width: 1080px;
+      display: grid;
+      grid-template-columns: minmax(280px, 720px) minmax(260px, 1fr);
+      gap: 16px;
+      align-items: start;
+    }
+
+    @media (max-width: 900px) {
+      .layout {
+        grid-template-columns: 1fr;
+        max-width: 720px;
+      }
+    }
+
+    .sprite-stage {
+      width: 100%;
+      max-width: 720px;
+      aspect-ratio: 1 / 1;
+      background: #060a10;
+      border: 2px solid var(--border);
+      border-radius: 24px;
+      overflow: hidden;
+      position: relative;
+      box-shadow: 0 18px 48px rgba(0, 0, 0, 0.55);
+      margin: 0 auto;
+    }
+
+    body.estop-mode .sprite-stage {
+      border-color: var(--red);
+      box-shadow: 0 0 36px rgba(255, 46, 76, 0.45);
+    }
+
+    #sprite-svg {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    .remote-panel {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .header-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .title {
+      font-size: 16px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+    }
+
+    .badge {
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(56, 232, 255, 0.14);
+      color: var(--cyan);
+      border: 1px solid rgba(56, 232, 255, 0.35);
+      text-transform: uppercase;
+    }
+
+    .badge.estop {
+      background: rgba(255, 46, 76, 0.22);
+      color: #ff99a8;
+      border-color: var(--red);
+    }
+
+    .metrics {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+    }
+
+    .card {
+      background: rgba(8, 12, 18, 0.72);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 10px 12px;
+    }
+
+    .card-label {
+      font-size: 11px;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      margin-bottom: 4px;
+    }
+
+    .card-value {
+      font-size: 16px;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .subtitle-box {
+      background: rgba(8, 12, 18, 0.8);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px;
+      font-size: 14px;
+      line-height: 1.4;
+      color: var(--text);
+      min-height: 54px;
+    }
+
+    .estop-btn {
+      width: 100%;
+      padding: 20px 16px;
+      border: 3px solid #ff8fa0;
+      border-radius: 16px;
+      background: linear-gradient(180deg, var(--red) 0%, var(--red-dark) 100%);
+      color: #ffffff;
+      font-size: 24px;
+      font-weight: 900;
+      letter-spacing: 0.12em;
+      cursor: pointer;
+      box-shadow: 0 10px 28px rgba(255, 46, 76, 0.42);
+      transition: transform 0.08s ease, box-shadow 0.08s ease;
+    }
+
+    .estop-btn:active {
+      transform: scale(0.98);
+      box-shadow: 0 4px 12px rgba(255, 46, 76, 0.6);
+    }
+
+    .footer-note {
+      font-size: 11px;
+      color: var(--muted);
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <main class="layout">
+    <section class="sprite-stage" aria-label="720x720 Digital Sprite Display">
+      <svg id="sprite-svg" viewBox="0 0 720 720" width="720" height="720" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <radialGradient id="face-glow" cx="50%" cy="46%" r="48%">
+            <stop offset="0%" stop-color="#142942" />
+            <stop offset="100%" stop-color="#070c14" />
+          </radialGradient>
+          <linearGradient id="doa-arc-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+            <stop offset="0%" stop-color="#38e8ff" stop-opacity="0" />
+            <stop offset="50%" stop-color="#38e8ff" stop-opacity="1" />
+            <stop offset="100%" stop-color="#38e8ff" stop-opacity="0" />
+          </linearGradient>
+        </defs>
+
+        <!-- Background disc -->
+        <rect x="0" y="0" width="720" height="720" fill="#060a10" />
+        <circle cx="360" cy="360" r="326" fill="url(#face-glow)" stroke="#1b2d45" stroke-width="4" />
+
+        <!-- XVF3800 360-deg DOA Ring -->
+        <g id="xvf3800-doa-ring" aria-label="XVF3800 Direction of Arrival Ring">
+          <circle cx="360" cy="360" r="338" fill="none" stroke="#16263b" stroke-width="10" stroke-dasharray="6 10" />
+          <g id="doa-ring-pointer" transform="rotate(0 360 360)">
+            <path d="M 272 34 A 338 338 0 0 1 448 34" fill="none" stroke="url(#doa-arc-grad)" stroke-width="14" stroke-linecap="round" />
+            <polygon points="360,10 348,36 372,36" fill="#38e8ff" />
+          </g>
+          <text x="360" y="688" text-anchor="middle" fill="#7f95b0" font-size="18" font-weight="700" letter-spacing="2" id="svg-doa-label">XVF3800 DOA · 0°</text>
+        </g>
+
+        <!-- Digital Sprite Eyes -->
+        <g id="sprite-eyes">
+          <g id="left-eye-group" transform="translate(245, 315)">
+            <rect id="left-eye-shape" x="-52" y="-66" width="104" height="132" rx="48" fill="#38e8ff" />
+            <circle id="left-pupil" cx="0" cy="0" r="22" fill="#061322" />
+            <circle cx="-14" cy="-22" r="10" fill="#ffffff" opacity="0.9" />
+          </g>
+          <g id="right-eye-group" transform="translate(475, 315)">
+            <rect id="right-eye-shape" x="-52" y="-66" width="104" height="132" rx="48" fill="#38e8ff" />
+            <circle id="right-pupil" cx="0" cy="0" r="22" fill="#061322" />
+            <circle cx="-14" cy="-22" r="10" fill="#ffffff" opacity="0.9" />
+          </g>
+        </g>
+
+        <!-- Digital Sprite Mouth -->
+        <path id="sprite-mouth" d="M 285 470 Q 360 520 435 470" fill="none" stroke="#38e8ff" stroke-width="14" stroke-linecap="round" />
+
+        <!-- Status banner inside 720x720 display -->
+        <text id="svg-mode-label" x="360" y="96" text-anchor="middle" fill="#38e8ff" font-size="22" font-weight="800" letter-spacing="4">IDLE</text>
+      </svg>
+    </section>
+
+    <aside class="remote-panel" aria-label="Mobile Remote Status and E-STOP">
+      <div class="header-row">
+        <div class="title">S3 · XLeRobot NERV 2.0</div>
+        <span id="status-badge" class="badge">ARMED</span>
+      </div>
+
+      <button id="estop-btn" class="estop-btn" type="button">E-STOP</button>
+
+      <div class="subtitle-box" id="subtitle-text">NERV 2.0 S0 Ready</div>
+
+      <div class="metrics">
+        <div class="card">
+          <div class="card-label">XVF3800 DOA</div>
+          <div class="card-value" id="metric-doa">0.0°</div>
+        </div>
+        <div class="card">
+          <div class="card-label">SKU Tier</div>
+          <div class="card-value" id="metric-sku">MAX</div>
+        </div>
+        <div class="card">
+          <div class="card-label">DDSM115 (P7 ≤2.5A)</div>
+          <div class="card-value" id="metric-base">0.00 m/s · 0.0A</div>
+        </div>
+        <div class="card">
+          <div class="card-label">ST-3215 (14×)</div>
+          <div class="card-value" id="metric-servos">0% load</div>
+        </div>
+      </div>
+
+      <div class="footer-note">Zero-CDN Loopback · Voice Thin Front-End Isolated (INC-1130)</div>
+    </aside>
+  </main>
+
+  <script>
+    (function () {
+      const MOUTH_PATHS = {
+        idle: "M 285 470 Q 360 515 435 470",
+        listening: "M 310 475 Q 360 500 410 475",
+        thinking: "M 295 485 Q 360 470 425 485",
+        speaking: "M 290 460 Q 360 545 430 460",
+        estop: "M 280 505 L 440 505",
+        overload: "M 285 505 Q 360 460 435 505"
+      };
+
+      const COLORS = {
+        idle: "#38e8ff",
+        listening: "#2ee59d",
+        thinking: "#ffb020",
+        speaking: "#38e8ff",
+        estop: "#ff2e4c",
+        overload: "#ffb020"
+      };
+
+      function applyState(state) {
+        const expr = state.estop_active ? "estop" : (state.expression || "idle");
+        const accent = COLORS[expr] || COLORS.idle;
+        const doa = Number(state.doa_deg || 0);
+
+        document.body.classList.toggle("estop-mode", Boolean(state.estop_active));
+
+        const pointer = document.getElementById("doa-ring-pointer");
+        pointer.setAttribute("transform", "rotate(" + doa.toFixed(1) + " 360 360)");
+
+        const rad = (doa * Math.PI) / 180;
+        const px = Math.sin(rad) * 14;
+        const py = -Math.cos(rad) * 10;
+        document.getElementById("left-pupil").setAttribute("cx", px.toFixed(1));
+        document.getElementById("left-pupil").setAttribute("cy", py.toFixed(1));
+        document.getElementById("right-pupil").setAttribute("cx", px.toFixed(1));
+        document.getElementById("right-pupil").setAttribute("cy", py.toFixed(1));
+
+        document.getElementById("left-eye-shape").setAttribute("fill", accent);
+        document.getElementById("right-eye-shape").setAttribute("fill", accent);
+
+        const mouth = document.getElementById("sprite-mouth");
+        mouth.setAttribute("d", MOUTH_PATHS[expr] || MOUTH_PATHS.idle);
+        mouth.setAttribute("stroke", accent);
+
+        const modeLabel = document.getElementById("svg-mode-label");
+        modeLabel.textContent = expr.toUpperCase();
+        modeLabel.setAttribute("fill", accent);
+
+        document.getElementById("svg-doa-label").textContent = "XVF3800 DOA · " + doa.toFixed(0) + "°";
+        document.getElementById("metric-doa").textContent = doa.toFixed(1) + "°";
+        document.getElementById("metric-sku").textContent = String(state.sku_tier || "max").toUpperCase();
+        document.getElementById("subtitle-text").textContent = state.subtitle || "";
+
+        const badge = document.getElementById("status-badge");
+        badge.textContent = state.estop_active ? "E-STOP LATCHED" : "ARMED";
+        badge.classList.toggle("estop", Boolean(state.estop_active));
+
+        if (state.base) {
+          const peakI = Math.max(Math.abs(state.base.left_current_a || 0), Math.abs(state.base.right_current_a || 0));
+          document.getElementById("metric-base").textContent =
+            Number(state.base.linear_mps || 0).toFixed(2) + " m/s · " + peakI.toFixed(1) + "A";
+        }
+        if (state.servos) {
+          const pct = Math.round(Number(state.servos.max_torque_ratio || 0) * 100);
+          document.getElementById("metric-servos").textContent = pct + "% load";
+        }
+      }
+
+      async function pollState() {
+        try {
+          const resp = await fetch("/api/state", { cache: "no-store" });
+          if (resp.ok) {
+            const data = await resp.json();
+            applyState(data);
+          }
+        } catch (_err) {
+          // Offline retry on next tick
+        }
+      }
+
+      document.getElementById("estop-btn").addEventListener("click", async function () {
+        try {
+          await fetch("/api/estop", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ reason: "sprite_ui_red_button" })
+          });
+        } finally {
+          pollState();
+        }
+      });
+
+      pollState();
+      setInterval(pollState, 500);
+    })();
+  </script>
+</body>
+</html>

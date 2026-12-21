@@ -1,3 +1,7 @@
+> **Fork Notice (`Yanshi-Robotics/XLeRobot`)**: This repository is a direct fork of **[Vector-Wangel/XLeRobot](https://github.com/Vector-Wangel/XLeRobot)** by **Vector Wang & the XLeRobot community**, preserving the upstream **Apache-2.0** `LICENSE` intact (see [NOTICE.md](NOTICE.md)). Yanshi Robotics S3 extensions (`Lite / Max / Ultra`, JLC sheet-metal v3 suspension, Orbbec Gemini 335, front `+15°` sprite screen, and zero-ROS NERV 2.0 runtime) are isolated under [`yanshi-hardware/`](yanshi-hardware/) and [`yanshi-nerv/`](yanshi-nerv/).
+
+---
+
 # [XLeRobot 🤖](https://xlerobot.readthedocs.io/en/latest/index.html)
 
 [![en](https://img.shields.io/badge/lang-en-blue.svg)](README.md)

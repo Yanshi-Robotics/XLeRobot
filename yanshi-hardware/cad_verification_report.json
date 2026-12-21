@@ -1,0 +1,1022 @@
+{
+  "gate": "G_CAD_10_10",
+  "overall_status": "PASS",
+  "thresholds": {
+    "bambu_safe_box_mm": [
+      242.0,
+      242.0,
+      242.0
+    ],
+    "zmin_tol_mm": 0.05,
+    "min_bed_contact_mm2": 100.0,
+    "min_metal_wall_mm": 3.0,
+    "min_plastic_wall_mm": 1.8
+  },
+  "summary": {
+    "jlc_metal_parts_checked": 3,
+    "jlc_metal_parts_passed": 3,
+    "plastic_brep_steps_checked": 8,
+    "plastic_brep_steps_passed": 8,
+    "custom_stls_checked": 8,
+    "custom_stls_passed": 8,
+    "plates_checked": 11,
+    "plates_passed": 11,
+    "forbidden_3mf_count": 0,
+    "forbidden_gcode_count": 0,
+    "zero_forbidden_files_ok": true,
+    "failure_count": 0
+  },
+  "failures": [],
+  "jlc_metal_v3": [
+    {
+      "file": "jlc-sheet-metal-v3/exports/jlc_v3_slide_plate_outer_4mm_5052.step",
+      "category": "metal_jlc_v3",
+      "exists": true,
+      "single_valid_solid": true,
+      "volume_cm3": 19.93,
+      "bbox_mm": [
+        84.0,
+        68.0,
+        4.0
+      ],
+      "ocp_wall_thickness_probe": {
+        "probed_faces": 26,
+        "valid_rays": 100,
+        "min_wall_mm": 4.0,
+        "p10_wall_mm": 4.0,
+        "median_wall_mm": 14.535,
+        "threshold_mm": 3.0,
+        "pass": true
+      },
+      "sha256": "89c21b96a3544d1151047fa19160f4d76cfc05d308c151626aab024f55704e8c",
+      "pass": true,
+      "dxf_valid": true,
+      "dxf_bytes": 18026,
+      "mirror_synced": true
+    },
+    {
+      "file": "jlc-sheet-metal-v3/exports/jlc_v3_slide_plate_inner_6mm_5052.step",
+      "category": "metal_jlc_v3",
+      "exists": true,
+      "single_valid_solid": true,
+      "volume_cm3": 29.1,
+      "bbox_mm": [
+        84.0,
+        68.0,
+        6.0
+      ],
+      "ocp_wall_thickness_probe": {
+        "probed_faces": 41,
+        "valid_rays": 121,
+        "min_wall_mm": 5.25,
+        "p10_wall_mm": 6.0,
+        "median_wall_mm": 13.92,
+        "threshold_mm": 3.0,
+        "pass": true
+      },
+      "sha256": "2043ade36c800881d1376e8313bba364e254ceb564d7c5c48e6904a606c55ee6",
+      "pass": true,
+      "dxf_valid": true,
+      "dxf_bytes": 21000,
+      "mirror_synced": true
+    },
+    {
+      "file": "jlc-sheet-metal-v3/exports/jlc_v3_clamp_l_bracket_3mm_304.step",
+      "category": "metal_jlc_v3",
+      "exists": true,
+      "single_valid_solid": true,
+      "volume_cm3": 17.94,
+      "bbox_mm": [
+        44.0,
+        76.0,
+        48.0
+      ],
+      "ocp_wall_thickness_probe": {
+        "probed_faces": 33,
+        "valid_rays": 112,
+        "min_wall_mm": 3.0,
+        "p10_wall_mm": 3.0,
+        "median_wall_mm": 13.232,
+        "threshold_mm": 3.0,
+        "pass": true
+      },
+      "sha256": "c10567f360bade371ea0b9c0cd6f4c94c51849cc64fdf2fcdad69be7a7e8e580",
+      "pass": true,
+      "dxf_valid": true,
+      "dxf_bytes": 19643,
+      "mirror_synced": true
+    }
+  ],
+  "plastic_brep_steps": [
+    {
+      "file": "print-stl/step/xlerobot_tolerance_coupon.step",
+      "category": "plastic_petg_custom",
+      "exists": true,
+      "single_valid_solid": true,
+      "volume_cm3": 19.33,
+      "bbox_mm": [
+        78.0,
+        48.0,
+        8.0
+      ],
+      "ocp_wall_thickness_probe": {
+        "probed_faces": 38,
+        "valid_rays": 104,
+        "min_wall_mm": 2.5,
+        "p10_wall_mm": 4.013,
+        "median_wall_mm": 8.428,
+        "threshold_mm": 1.8,
+        "pass": true
+      },
+      "sha256": "39c2a3ae69dcab972a6c38ad289c71e79ef740f56cee8bf9fbd2380964a5ebb9",
+      "pass": true
+    },
+    {
+      "file": "print-stl/step/gemini335_head_mount.step",
+      "category": "plastic_petg_custom",
+      "exists": true,
+      "single_valid_solid": true,
+      "volume_cm3": 27.81,
+      "bbox_mm": [
+        76.0,
+        49.0,
+        39.0
+      ],
+      "ocp_wall_thickness_probe": {
+        "probed_faces": 31,
+        "valid_rays": 134,
+        "min_wall_mm": 2.754,
+        "p10_wall_mm": 4.5,
+        "median_wall_mm": 10.883,
+        "threshold_mm": 1.8,
+        "pass": true
+      },
+      "sha256": "e77a734f811cab9c29703325ed4eaa4362dfaa1cdd0a0ec11fd58adf6886ee08",
+      "pass": true
+    },
+    {
+      "file": "print-stl/step/d435i_head_mount.step",
+      "category": "plastic_petg_custom",
+      "exists": true,
+      "single_valid_solid": true,
+      "volume_cm3": 29.28,
+      "bbox_mm": [
+        82.0,
+        49.0,
+        39.0
+      ],
+      "ocp_wall_thickness_probe": {
+        "probed_faces": 31,
+        "valid_rays": 130,
+        "min_wall_mm": 2.754,
+        "p10_wall_mm": 4.5,
+        "median_wall_mm": 9.937,
+        "threshold_mm": 1.8,
+        "pass": true
+      },
+      "sha256": "6c199e3bc9cb21c47f8df61b9cab2dc58aa44647dfe9eeab069a7b59702e1769",
+      "pass": true
+    },
+    {
+      "file": "print-stl/step/neck_collar_symmetric_front15_4c_rear_5h.step",
+      "category": "plastic_petg_custom",
+      "exists": true,
+      "single_valid_solid": true,
+      "volume_cm3": 102.52,
+      "bbox_mm": [
+        72.0,
+        89.0,
+        40.0
+      ],
+      "ocp_wall_thickness_probe": {
+        "probed_faces": 32,
+        "valid_rays": 161,
+        "min_wall_mm": 5.3,
+        "p10_wall_mm": 5.338,
+        "median_wall_mm": 7.403,
+        "threshold_mm": 1.8,
+        "pass": true
+      },
+      "sha256": "52adbd1c754cc24ddad9d9a0420a831b9519c0a08f7a6562195f1eb398c78420",
+      "pass": true
+    },
+    {
+      "file": "print-stl/step/xvf3800_tray_mount.step",
+      "category": "plastic_petg_custom",
+      "exists": true,
+      "single_valid_solid": true,
+      "volume_cm3": 38.01,
+      "bbox_mm": [
+        116.46,
+        122.3,
+        16.0
+      ],
+      "ocp_wall_thickness_probe": {
+        "probed_faces": 15,
+        "valid_rays": 77,
+        "min_wall_mm": 3.873,
+        "p10_wall_mm": 4.0,
+        "median_wall_mm": 5.0,
+        "threshold_mm": 1.8,
+        "pass": true
+      },
+      "sha256": "cd137e563919be12c215de823527701e2cafe3d1bcd64e12471ec55a9467a211",
+      "pass": true
+    },
+    {
+      "file": "print-stl/step/xvf3800_neck_fallback_mount.step",
+      "category": "plastic_petg_custom",
+      "exists": true,
+      "single_valid_solid": true,
+      "volume_cm3": 74.95,
+      "bbox_mm": [
+        111.0,
+        119.0,
+        42.0
+      ],
+      "ocp_wall_thickness_probe": {
+        "probed_faces": 26,
+        "valid_rays": 114,
+        "min_wall_mm": 4.2,
+        "p10_wall_mm": 4.44,
+        "median_wall_mm": 12.348,
+        "threshold_mm": 1.8,
+        "pass": true
+      },
+      "sha256": "3cbfa5025bce4ace9bda02d023ce3909ef90997dc692d2fbd886c4c770218af3",
+      "pass": true
+    },
+    {
+      "file": "print-stl/step/estop_20a_bracket.step",
+      "category": "plastic_petg_custom",
+      "exists": true,
+      "single_valid_solid": true,
+      "volume_cm3": 61.67,
+      "bbox_mm": [
+        60.0,
+        87.0,
+        28.0
+      ],
+      "ocp_wall_thickness_probe": {
+        "probed_faces": 33,
+        "valid_rays": 121,
+        "min_wall_mm": 2.854,
+        "p10_wall_mm": 5.0,
+        "median_wall_mm": 16.8,
+        "threshold_mm": 1.8,
+        "pass": true
+      },
+      "sha256": "fa0d177244625feea811c56aeb2cf39d1acbb227a9749321fdee5cc366e7b75e",
+      "pass": true
+    },
+    {
+      "file": "print-stl/step/rdk_x5_tray_cradle.step",
+      "category": "plastic_petg_custom",
+      "exists": true,
+      "single_valid_solid": true,
+      "volume_cm3": 24.23,
+      "bbox_mm": [
+        98.0,
+        68.0,
+        10.0
+      ],
+      "ocp_wall_thickness_probe": {
+        "probed_faces": 54,
+        "valid_rays": 171,
+        "min_wall_mm": 3.05,
+        "p10_wall_mm": 3.05,
+        "median_wall_mm": 10.0,
+        "threshold_mm": 1.8,
+        "pass": true
+      },
+      "sha256": "4b93a1a0997491dd48f4a4050f2018105237b540f6cb1f1260a496dc57d78f9e",
+      "pass": true
+    }
+  ],
+  "custom_stls": [
+    {
+      "file": "print-stl/00-first-print-30min-tolerance-coupon/xlerobot_tolerance_coupon.stl",
+      "exists": true,
+      "pure_binary_stl": true,
+      "watertight": true,
+      "open_edges": 0,
+      "nonmanifold_edges": 0,
+      "volume_cm3": 19.34,
+      "faces": 3300,
+      "bounds_min_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_max_mm": [
+        78.0,
+        48.0,
+        8.0
+      ],
+      "extent_mm": [
+        78.0,
+        48.0,
+        8.0
+      ],
+      "zmin_ok": true,
+      "bed_contact_mm2": 2469.8,
+      "bed_contact_ok": true,
+      "bambu_242_safe_box_ok": true,
+      "floating_shell_check": {
+        "component_count": 1,
+        "cluster_count": 1,
+        "max_cluster_zmin_mm": 0.0,
+        "floating_clusters": [],
+        "pass": true
+      },
+      "sha256": "7d7317bf99bcf5c918cc627b3f744c3e8d3bd88db9e04a1aac5e5c91b0eb2db2",
+      "pass": true
+    },
+    {
+      "file": "print-stl/original/gemini335_head_mount.stl",
+      "exists": true,
+      "pure_binary_stl": true,
+      "watertight": true,
+      "open_edges": 0,
+      "nonmanifold_edges": 0,
+      "volume_cm3": 27.8,
+      "faces": 3784,
+      "bounds_min_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_max_mm": [
+        76.0,
+        49.0,
+        39.0
+      ],
+      "extent_mm": [
+        76.0,
+        49.0,
+        39.0
+      ],
+      "zmin_ok": true,
+      "bed_contact_mm2": 3663.9,
+      "bed_contact_ok": true,
+      "bambu_242_safe_box_ok": true,
+      "floating_shell_check": {
+        "component_count": 1,
+        "cluster_count": 1,
+        "max_cluster_zmin_mm": 0.0,
+        "floating_clusters": [],
+        "pass": true
+      },
+      "sha256": "599b7a7f8eeaeffe05045d9f37155bda65f9b3e7e4038783f00c5def57a886b0",
+      "pass": true
+    },
+    {
+      "file": "print-stl/original/d435i_head_mount.stl",
+      "exists": true,
+      "pure_binary_stl": true,
+      "watertight": true,
+      "open_edges": 0,
+      "nonmanifold_edges": 0,
+      "volume_cm3": 29.27,
+      "faces": 3784,
+      "bounds_min_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_max_mm": [
+        82.0,
+        49.0,
+        39.0
+      ],
+      "extent_mm": [
+        82.0,
+        49.0,
+        39.0
+      ],
+      "zmin_ok": true,
+      "bed_contact_mm2": 3957.9,
+      "bed_contact_ok": true,
+      "bambu_242_safe_box_ok": true,
+      "floating_shell_check": {
+        "component_count": 1,
+        "cluster_count": 1,
+        "max_cluster_zmin_mm": 0.0,
+        "floating_clusters": [],
+        "pass": true
+      },
+      "sha256": "3392626c19480364c20d878522237d850823ab5e59fc24a5721298b1b7b76647",
+      "pass": true
+    },
+    {
+      "file": "print-stl/original/neck_collar_symmetric_front15_4c_rear_5h.stl",
+      "exists": true,
+      "pure_binary_stl": true,
+      "watertight": true,
+      "open_edges": 0,
+      "nonmanifold_edges": 0,
+      "volume_cm3": 102.52,
+      "faces": 4300,
+      "bounds_min_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_max_mm": [
+        72.0,
+        89.0,
+        40.0
+      ],
+      "extent_mm": [
+        72.0,
+        89.0,
+        40.0
+      ],
+      "zmin_ok": true,
+      "bed_contact_mm2": 2956.4,
+      "bed_contact_ok": true,
+      "bambu_242_safe_box_ok": true,
+      "floating_shell_check": {
+        "component_count": 1,
+        "cluster_count": 1,
+        "max_cluster_zmin_mm": 0.0,
+        "floating_clusters": [],
+        "pass": true
+      },
+      "sha256": "627f47c8f38c470743946e3f4b0de6bb1d78f5caac5cee944167f40d86f15fb3",
+      "pass": true
+    },
+    {
+      "file": "print-stl/original/xvf3800_tray_mount.stl",
+      "exists": true,
+      "pure_binary_stl": true,
+      "watertight": true,
+      "open_edges": 0,
+      "nonmanifold_edges": 0,
+      "volume_cm3": 38.01,
+      "faces": 2546,
+      "bounds_min_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_max_mm": [
+        116.459,
+        122.269,
+        16.0
+      ],
+      "extent_mm": [
+        116.46,
+        122.27,
+        16.0
+      ],
+      "zmin_ok": true,
+      "bed_contact_mm2": 4778.8,
+      "bed_contact_ok": true,
+      "bambu_242_safe_box_ok": true,
+      "floating_shell_check": {
+        "component_count": 1,
+        "cluster_count": 1,
+        "max_cluster_zmin_mm": 0.0,
+        "floating_clusters": [],
+        "pass": true
+      },
+      "sha256": "b2c1af86efe11a4e260b9b94621fbcce1b27226ad261e09b19557f9539ca5522",
+      "pass": true
+    },
+    {
+      "file": "print-stl/original/xvf3800_neck_fallback_mount.stl",
+      "exists": true,
+      "pure_binary_stl": true,
+      "watertight": true,
+      "open_edges": 0,
+      "nonmanifold_edges": 0,
+      "volume_cm3": 74.93,
+      "faces": 3404,
+      "bounds_min_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_max_mm": [
+        110.999,
+        119.0,
+        42.0
+      ],
+      "extent_mm": [
+        111.0,
+        119.0,
+        42.0
+      ],
+      "zmin_ok": true,
+      "bed_contact_mm2": 9089.6,
+      "bed_contact_ok": true,
+      "bambu_242_safe_box_ok": true,
+      "floating_shell_check": {
+        "component_count": 1,
+        "cluster_count": 1,
+        "max_cluster_zmin_mm": 0.0,
+        "floating_clusters": [],
+        "pass": true
+      },
+      "sha256": "14c0e250ca99bc46dbdfdc43ffe391beab6e4fb0914c7869c44f75711f0d63f0",
+      "pass": true
+    },
+    {
+      "file": "print-stl/original/estop_20a_bracket.stl",
+      "exists": true,
+      "pure_binary_stl": true,
+      "watertight": true,
+      "open_edges": 0,
+      "nonmanifold_edges": 0,
+      "volume_cm3": 61.68,
+      "faces": 1488,
+      "bounds_min_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_max_mm": [
+        60.0,
+        87.0,
+        28.0
+      ],
+      "extent_mm": [
+        60.0,
+        87.0,
+        28.0
+      ],
+      "zmin_ok": true,
+      "bed_contact_mm2": 4357.1,
+      "bed_contact_ok": true,
+      "bambu_242_safe_box_ok": true,
+      "floating_shell_check": {
+        "component_count": 1,
+        "cluster_count": 1,
+        "max_cluster_zmin_mm": 0.0,
+        "floating_clusters": [],
+        "pass": true
+      },
+      "sha256": "795655b715b5a0973c9fd883959281a491f0a2dfcbca1eac2dcc74e916bb779f",
+      "pass": true
+    },
+    {
+      "file": "print-stl/original/rdk_x5_tray_cradle.stl",
+      "exists": true,
+      "pure_binary_stl": true,
+      "watertight": true,
+      "open_edges": 0,
+      "nonmanifold_edges": 0,
+      "volume_cm3": 24.23,
+      "faces": 4208,
+      "bounds_min_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_max_mm": [
+        98.0,
+        68.0,
+        10.0
+      ],
+      "extent_mm": [
+        98.0,
+        68.0,
+        10.0
+      ],
+      "zmin_ok": true,
+      "bed_contact_mm2": 5476.4,
+      "bed_contact_ok": true,
+      "bambu_242_safe_box_ok": true,
+      "floating_shell_check": {
+        "component_count": 1,
+        "cluster_count": 1,
+        "max_cluster_zmin_mm": 0.0,
+        "floating_clusters": [],
+        "pass": true
+      },
+      "sha256": "6614f641529174fc6a4f82af37f4dcc70bcd11713805fa39a94f8f45648e2bc8",
+      "pass": true
+    }
+  ],
+  "print_plates": [
+    {
+      "file": "print-stl/plate/plate_01_calibration_and_gauges.stl",
+      "exists": true,
+      "pure_binary_stl": true,
+      "watertight": true,
+      "open_edges": 0,
+      "nonmanifold_edges": 0,
+      "volume_cm3": 54.14,
+      "faces": 20202,
+      "bounds_min_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_max_mm": [
+        195.0,
+        94.0,
+        10.0
+      ],
+      "extent_mm": [
+        195.0,
+        94.0,
+        10.0
+      ],
+      "zmin_ok": true,
+      "bed_contact_mm2": 6653.8,
+      "bed_contact_ok": true,
+      "bambu_242_safe_box_ok": true,
+      "floating_shell_check": {
+        "component_count": 4,
+        "cluster_count": 4,
+        "max_cluster_zmin_mm": 0.0,
+        "floating_clusters": [],
+        "pass": true
+      },
+      "sha256": "0520aa045e2d3b08ed9a696ef101cfa3b508f727d42d74ff27011c95493568b7",
+      "pass": true
+    },
+    {
+      "file": "print-stl/plate/plate_02_armbase_rails.stl",
+      "exists": true,
+      "pure_binary_stl": true,
+      "watertight": true,
+      "open_edges": 0,
+      "nonmanifold_edges": 0,
+      "volume_cm3": 539.01,
+      "faces": 8536,
+      "bounds_min_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_max_mm": [
+        199.7,
+        178.435,
+        121.8
+      ],
+      "extent_mm": [
+        199.7,
+        178.44,
+        121.8
+      ],
+      "zmin_ok": true,
+      "bed_contact_mm2": 18031.1,
+      "bed_contact_ok": true,
+      "bambu_242_safe_box_ok": true,
+      "floating_shell_check": {
+        "component_count": 2,
+        "cluster_count": 2,
+        "max_cluster_zmin_mm": 0.0,
+        "floating_clusters": [],
+        "pass": true
+      },
+      "sha256": "e010397e3ebf00a88c9489387d20e6e095dd5c092826f2ebfa2027eb0e0cda28",
+      "pass": true
+    },
+    {
+      "file": "print-stl/plate/plate_03_armbase_spine_and_discs.stl",
+      "exists": true,
+      "pure_binary_stl": true,
+      "watertight": true,
+      "open_edges": 0,
+      "nonmanifold_edges": 0,
+      "volume_cm3": 467.02,
+      "faces": 7958,
+      "bounds_min_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_max_mm": [
+        232.0,
+        188.959,
+        150.5
+      ],
+      "extent_mm": [
+        232.0,
+        188.96,
+        150.5
+      ],
+      "zmin_ok": true,
+      "bed_contact_mm2": 21614.1,
+      "bed_contact_ok": true,
+      "bambu_242_safe_box_ok": true,
+      "floating_shell_check": {
+        "component_count": 3,
+        "cluster_count": 3,
+        "max_cluster_zmin_mm": 0.0,
+        "floating_clusters": [],
+        "pass": true
+      },
+      "sha256": "355d35c34edb018dcd72a7a3769e76b6e92099050677c2635b61eb1579441e1f",
+      "pass": true
+    },
+    {
+      "file": "print-stl/plate/plate_04_head_neck_pillar.stl",
+      "exists": true,
+      "pure_binary_stl": true,
+      "watertight": true,
+      "open_edges": 0,
+      "nonmanifold_edges": 0,
+      "volume_cm3": 165.79,
+      "faces": 16868,
+      "bounds_min_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_max_mm": [
+        228.598,
+        230.959,
+        85.239
+      ],
+      "extent_mm": [
+        228.6,
+        230.96,
+        85.24
+      ],
+      "zmin_ok": true,
+      "bed_contact_mm2": 7885.5,
+      "bed_contact_ok": true,
+      "bambu_242_safe_box_ok": true,
+      "floating_shell_check": {
+        "component_count": 1,
+        "cluster_count": 1,
+        "max_cluster_zmin_mm": 0.0,
+        "floating_clusters": [],
+        "pass": true
+      },
+      "sha256": "6fde0535996eff05345ea715749621043d5563719477125a680d21ea3d0e6ab9",
+      "pass": true
+    },
+    {
+      "file": "print-stl/plate/plate_05_head_gimbal_and_rgbd_mounts.stl",
+      "exists": true,
+      "pure_binary_stl": true,
+      "watertight": true,
+      "open_edges": 0,
+      "nonmanifold_edges": 0,
+      "volume_cm3": 191.76,
+      "faces": 186392,
+      "bounds_min_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_max_mm": [
+        230.416,
+        173.0,
+        74.897
+      ],
+      "extent_mm": [
+        230.42,
+        173.0,
+        74.9
+      ],
+      "zmin_ok": true,
+      "bed_contact_mm2": 12937.7,
+      "bed_contact_ok": true,
+      "bambu_242_safe_box_ok": true,
+      "floating_shell_check": {
+        "component_count": 7,
+        "cluster_count": 7,
+        "max_cluster_zmin_mm": 0.0,
+        "floating_clusters": [],
+        "pass": true
+      },
+      "sha256": "fe64f66f8dc68db1d0a33c4cffc34c34f5f37289d5912fbfe07bb18d9db0dc4a",
+      "pass": true
+    },
+    {
+      "file": "print-stl/plate/plate_06_follower_arm_left.stl",
+      "exists": true,
+      "pure_binary_stl": true,
+      "watertight": true,
+      "open_edges": 0,
+      "nonmanifold_edges": 0,
+      "volume_cm3": 538.13,
+      "faces": 130920,
+      "bounds_min_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_max_mm": [
+        233.497,
+        234.28,
+        87.0
+      ],
+      "extent_mm": [
+        233.5,
+        234.28,
+        87.0
+      ],
+      "zmin_ok": true,
+      "bed_contact_mm2": 11231.6,
+      "bed_contact_ok": true,
+      "bambu_242_safe_box_ok": true,
+      "floating_shell_check": {
+        "component_count": 10,
+        "cluster_count": 5,
+        "max_cluster_zmin_mm": 0.0,
+        "floating_clusters": [],
+        "pass": true
+      },
+      "sha256": "51639096bcd01fc0d487da0606b12d3a111045011cef60e216f54369b3029159",
+      "pass": true
+    },
+    {
+      "file": "print-stl/plate/plate_07_follower_arm_right.stl",
+      "exists": true,
+      "pure_binary_stl": true,
+      "watertight": true,
+      "open_edges": 0,
+      "nonmanifold_edges": 0,
+      "volume_cm3": 538.13,
+      "faces": 130920,
+      "bounds_min_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_max_mm": [
+        233.497,
+        234.28,
+        87.0
+      ],
+      "extent_mm": [
+        233.5,
+        234.28,
+        87.0
+      ],
+      "zmin_ok": true,
+      "bed_contact_mm2": 11231.6,
+      "bed_contact_ok": true,
+      "bambu_242_safe_box_ok": true,
+      "floating_shell_check": {
+        "component_count": 10,
+        "cluster_count": 5,
+        "max_cluster_zmin_mm": 0.0,
+        "floating_clusters": [],
+        "pass": true
+      },
+      "sha256": "51639096bcd01fc0d487da0606b12d3a111045011cef60e216f54369b3029159",
+      "pass": true
+    },
+    {
+      "file": "print-stl/plate/plate_08_tpu95a_finray_fingers.stl",
+      "exists": true,
+      "pure_binary_stl": true,
+      "watertight": true,
+      "open_edges": 0,
+      "nonmanifold_edges": 0,
+      "volume_cm3": 40.85,
+      "faces": 13920,
+      "bounds_min_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_max_mm": [
+        67.183,
+        144.188,
+        24.059
+      ],
+      "extent_mm": [
+        67.18,
+        144.19,
+        24.06
+      ],
+      "zmin_ok": true,
+      "bed_contact_mm2": 2110.9,
+      "bed_contact_ok": true,
+      "bambu_242_safe_box_ok": true,
+      "floating_shell_check": {
+        "component_count": 4,
+        "cluster_count": 4,
+        "max_cluster_zmin_mm": 0.0,
+        "floating_clusters": [],
+        "pass": true
+      },
+      "sha256": "80cdf8b2debde2c97957de9b6560855cd686906a3690fbdf713ca80d7c6e5f71",
+      "pass": true
+    },
+    {
+      "file": "print-stl/plate/plate_09_leader_arm_second.stl",
+      "exists": true,
+      "pure_binary_stl": true,
+      "watertight": true,
+      "open_edges": 0,
+      "nonmanifold_edges": 0,
+      "volume_cm3": 605.49,
+      "faces": 98854,
+      "bounds_min_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_max_mm": [
+        228.227,
+        230.21,
+        88.125
+      ],
+      "extent_mm": [
+        228.23,
+        230.21,
+        88.12
+      ],
+      "zmin_ok": true,
+      "bed_contact_mm2": 10961.3,
+      "bed_contact_ok": true,
+      "bambu_242_safe_box_ok": true,
+      "floating_shell_check": {
+        "component_count": 11,
+        "cluster_count": 4,
+        "max_cluster_zmin_mm": 0.0,
+        "floating_clusters": [],
+        "pass": true
+      },
+      "sha256": "afd2b352be672408f5bdaa3a8a97b278815e86a541b7a6c87d50d5cdd7f1d07e",
+      "pass": true
+    },
+    {
+      "file": "print-stl/plate/plate_10_compute_power_and_estop.stl",
+      "exists": true,
+      "pure_binary_stl": true,
+      "watertight": true,
+      "open_edges": 0,
+      "nonmanifold_edges": 0,
+      "volume_cm3": 147.56,
+      "faces": 36752,
+      "bounds_min_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_max_mm": [
+        227.5,
+        176.0,
+        28.0
+      ],
+      "extent_mm": [
+        227.5,
+        176.0,
+        28.0
+      ],
+      "zmin_ok": true,
+      "bed_contact_mm2": 22254.6,
+      "bed_contact_ok": true,
+      "bambu_242_safe_box_ok": true,
+      "floating_shell_check": {
+        "component_count": 10,
+        "cluster_count": 10,
+        "max_cluster_zmin_mm": 0.0,
+        "floating_clusters": [],
+        "pass": true
+      },
+      "sha256": "e4adaa0dcc110f9e60f8c41598e8554323dc4c8530354fa0b4c075cac2dc23bd",
+      "pass": true
+    },
+    {
+      "file": "print-stl/plate/plate_11_hri_screen_and_audio.stl",
+      "exists": true,
+      "pure_binary_stl": true,
+      "watertight": true,
+      "open_edges": 0,
+      "nonmanifold_edges": 0,
+      "volume_cm3": 215.45,
+      "faces": 10250,
+      "bounds_min_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "bounds_max_mm": [
+        237.999,
+        236.0,
+        42.0
+      ],
+      "extent_mm": [
+        238.0,
+        236.0,
+        42.0
+      ],
+      "zmin_ok": true,
+      "bed_contact_mm2": 16824.7,
+      "bed_contact_ok": true,
+      "bambu_242_safe_box_ok": true,
+      "floating_shell_check": {
+        "component_count": 3,
+        "cluster_count": 3,
+        "max_cluster_zmin_mm": 0.0,
+        "floating_clusters": [],
+        "pass": true
+      },
+      "sha256": "18ecc05eab11b46cf36b85338979f8d7ca95c0e955c3a618d5248a912e32269c",
+      "pass": true
+    }
+  ]
+}

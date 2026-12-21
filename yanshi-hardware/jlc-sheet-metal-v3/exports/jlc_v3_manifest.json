@@ -1,0 +1,128 @@
+{
+  "schema_version": "1.0.0",
+  "system": "XLeRobot JLC Sheet-Metal v3 Subframe",
+  "ssot_mm": {
+    "cart_outer_xyz_mm": [
+      450.0,
+      350.0,
+      770.0
+    ],
+    "tube_od_mm": 19.0,
+    "tube_center_z_mm": 71.5,
+    "susp_datum_x_mm": 112.0,
+    "rail_outer_x_mm": 102.0,
+    "wheel_track_mm": 312.72,
+    "plate_w_mm": 84.0,
+    "plate_h_mm": 68.0,
+    "plate_outer_t_mm": 4.0,
+    "plate_inner_t_mm": 6.0,
+    "plate_corner_r_mm": 4.0,
+    "wire_arch_r_mm": 10.0,
+    "m5_slot_x_mm": 34.0,
+    "m5_slot_w_mm": 5.5,
+    "m5_slot_cc_mm": 36.0,
+    "m5_slot_total_mm": 41.5,
+    "susp_m5_x_mm": 16.0,
+    "susp_m5_y_mm": 10.0,
+    "susp_m5_clear_d_mm": 5.3,
+    "susp_m5_hex_af_mm": 8.3,
+    "m3_tack_ys_mm": [
+      0.0,
+      24.0
+    ],
+    "m3_clear_d_mm": 3.4,
+    "m3_csk_top_d_mm": 6.4,
+    "m3_tap_pilot_d_mm": 2.5,
+    "bracket_t_mm": 3.0,
+    "bracket_r_in_mm": 3.0,
+    "bracket_r_out_mm": 6.0,
+    "bracket_k_factor": 0.44,
+    "bracket_w_mm": 76.0,
+    "bracket_leg_clamp_mm": 44.0,
+    "bracket_leg_rail_mm": 48.0,
+    "bracket_corner_r_mm": 3.0,
+    "clamp_m6_x_mm": 24.0,
+    "clamp_m6_pitch_y_mm": 33.0,
+    "clamp_m6_slot_w_mm": 6.6,
+    "clamp_m6_slot_cc_mm": 12.0,
+    "rail_m5_zs_mm": [
+      16.0,
+      36.0
+    ],
+    "rail_m5_y_offset_mm": 18.0,
+    "rail_m5_slot_w_mm": 5.5,
+    "rail_m5_slot_cc_mm": 14.0
+  },
+  "total_custom_metal_mass_g": 831.8,
+  "parts": [
+    {
+      "name": "jlc_v3_slide_plate_outer_4mm_5052",
+      "step_file": "jlc_v3_slide_plate_outer_4mm_5052.step",
+      "dxf_file": "jlc_v3_slide_plate_outer_4mm_5052.dxf",
+      "material": "5052-H32 Aluminum",
+      "thickness_mm": 4.0,
+      "qty_per_robot": 2,
+      "process": "Laser cut + 2x M3 90-deg countersink (outer face)",
+      "bbox_3d_mm": [
+        84.0,
+        68.0,
+        4.0
+      ],
+      "flat_pattern_xy_mm": [
+        84.0,
+        68.0
+      ],
+      "volume_cm3": 19.93,
+      "unit_mass_g": 53.4,
+      "total_mass_g": 106.8,
+      "step_sha256": "89c21b96a3544d1151047fa19160f4d76cfc05d308c151626aab024f55704e8c",
+      "dxf_sha256": "f636d2c98462601a23925b797e995dff337bcc8126af48d0f102afdd5b59e701"
+    },
+    {
+      "name": "jlc_v3_slide_plate_inner_6mm_5052",
+      "step_file": "jlc_v3_slide_plate_inner_6mm_5052.step",
+      "dxf_file": "jlc_v3_slide_plate_inner_6mm_5052.dxf",
+      "material": "5052-H32 Aluminum",
+      "thickness_mm": 6.0,
+      "qty_per_robot": 2,
+      "process": "Laser cut + 2x M3x0.5 through-tapping",
+      "bbox_3d_mm": [
+        84.0,
+        68.0,
+        6.0
+      ],
+      "flat_pattern_xy_mm": [
+        84.0,
+        68.0
+      ],
+      "volume_cm3": 29.1,
+      "unit_mass_g": 78.0,
+      "total_mass_g": 156.0,
+      "step_sha256": "2043ade36c800881d1376e8313bba364e254ceb564d7c5c48e6904a606c55ee6",
+      "dxf_sha256": "f6249f3cb8433cc4a62bbdc42bfaa8640996a24a9625fc4e58a496659ba418bf"
+    },
+    {
+      "name": "jlc_v3_clamp_l_bracket_3mm_304",
+      "step_file": "jlc_v3_clamp_l_bracket_3mm_304.step",
+      "dxf_file": "jlc_v3_clamp_l_bracket_3mm_304.dxf",
+      "material": "304 Stainless Steel",
+      "thickness_mm": 3.0,
+      "qty_per_robot": 4,
+      "process": "Laser cut + single 90-deg air bend (R_in=3.0 mm, K=0.44)",
+      "bbox_3d_mm": [
+        44.0,
+        76.0,
+        48.0
+      ],
+      "flat_pattern_xy_mm": [
+        86.79,
+        76.0
+      ],
+      "volume_cm3": 17.94,
+      "unit_mass_g": 142.3,
+      "total_mass_g": 569.0,
+      "step_sha256": "c10567f360bade371ea0b9c0cd6f4c94c51849cc64fdf2fcdad69be7a7e8e580",
+      "dxf_sha256": "d58264f06e4c49ca78c29457e255872204ddfa38fd6efe1be018ac358ed54f48"
+    }
+  ]
+}

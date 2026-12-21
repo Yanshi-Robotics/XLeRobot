@@ -1,0 +1,898 @@
+{
+  "schema_version": "1.0.0",
+  "project": "XLeRobot Pure Binary STL Print Pack (11 Plates · Bambu 256x256)",
+  "safe_box_mm": [
+    242.0,
+    242.0,
+    242.0
+  ],
+  "format": "Pure Binary STL only (zero .3mf, zero .gcode)",
+  "custom_parts": [
+    {
+      "name": "xlerobot_tolerance_coupon",
+      "stl_relpath": "00-first-print-30min-tolerance-coupon/xlerobot_tolerance_coupon.stl",
+      "step_relpath": "step/xlerobot_tolerance_coupon.step",
+      "extent_mm": [
+        78.0,
+        48.0,
+        8.0
+      ],
+      "volume_cm3": 19.34,
+      "faces": 3300,
+      "stl_sha256": "7d7317bf99bcf5c918cc627b3f744c3e8d3bd88db9e04a1aac5e5c91b0eb2db2",
+      "step_sha256": "39c2a3ae69dcab972a6c38ad289c71e79ef740f56cee8bf9fbd2380964a5ebb9"
+    },
+    {
+      "name": "gemini335_head_mount",
+      "stl_relpath": "original/gemini335_head_mount.stl",
+      "step_relpath": "step/gemini335_head_mount.step",
+      "extent_mm": [
+        76.0,
+        49.0,
+        39.0
+      ],
+      "volume_cm3": 27.8,
+      "faces": 3784,
+      "stl_sha256": "599b7a7f8eeaeffe05045d9f37155bda65f9b3e7e4038783f00c5def57a886b0",
+      "step_sha256": "e77a734f811cab9c29703325ed4eaa4362dfaa1cdd0a0ec11fd58adf6886ee08"
+    },
+    {
+      "name": "d435i_head_mount",
+      "stl_relpath": "original/d435i_head_mount.stl",
+      "step_relpath": "step/d435i_head_mount.step",
+      "extent_mm": [
+        82.0,
+        49.0,
+        39.0
+      ],
+      "volume_cm3": 29.27,
+      "faces": 3784,
+      "stl_sha256": "3392626c19480364c20d878522237d850823ab5e59fc24a5721298b1b7b76647",
+      "step_sha256": "6c199e3bc9cb21c47f8df61b9cab2dc58aa44647dfe9eeab069a7b59702e1769"
+    },
+    {
+      "name": "neck_collar_symmetric_front15_4c_rear_5h",
+      "stl_relpath": "original/neck_collar_symmetric_front15_4c_rear_5h.stl",
+      "step_relpath": "step/neck_collar_symmetric_front15_4c_rear_5h.step",
+      "extent_mm": [
+        72.0,
+        89.0,
+        40.0
+      ],
+      "volume_cm3": 102.52,
+      "faces": 4300,
+      "stl_sha256": "627f47c8f38c470743946e3f4b0de6bb1d78f5caac5cee944167f40d86f15fb3",
+      "step_sha256": "52adbd1c754cc24ddad9d9a0420a831b9519c0a08f7a6562195f1eb398c78420"
+    },
+    {
+      "name": "xvf3800_tray_mount",
+      "stl_relpath": "original/xvf3800_tray_mount.stl",
+      "step_relpath": "step/xvf3800_tray_mount.step",
+      "extent_mm": [
+        116.46,
+        122.27,
+        16.0
+      ],
+      "volume_cm3": 38.01,
+      "faces": 2546,
+      "stl_sha256": "b2c1af86efe11a4e260b9b94621fbcce1b27226ad261e09b19557f9539ca5522",
+      "step_sha256": "cd137e563919be12c215de823527701e2cafe3d1bcd64e12471ec55a9467a211"
+    },
+    {
+      "name": "xvf3800_neck_fallback_mount",
+      "stl_relpath": "original/xvf3800_neck_fallback_mount.stl",
+      "step_relpath": "step/xvf3800_neck_fallback_mount.step",
+      "extent_mm": [
+        111.0,
+        119.0,
+        42.0
+      ],
+      "volume_cm3": 74.93,
+      "faces": 3404,
+      "stl_sha256": "14c0e250ca99bc46dbdfdc43ffe391beab6e4fb0914c7869c44f75711f0d63f0",
+      "step_sha256": "3cbfa5025bce4ace9bda02d023ce3909ef90997dc692d2fbd886c4c770218af3"
+    },
+    {
+      "name": "estop_20a_bracket",
+      "stl_relpath": "original/estop_20a_bracket.stl",
+      "step_relpath": "step/estop_20a_bracket.step",
+      "extent_mm": [
+        60.0,
+        87.0,
+        28.0
+      ],
+      "volume_cm3": 61.68,
+      "faces": 1488,
+      "stl_sha256": "795655b715b5a0973c9fd883959281a491f0a2dfcbca1eac2dcc74e916bb779f",
+      "step_sha256": "fa0d177244625feea811c56aeb2cf39d1acbb227a9749321fdee5cc366e7b75e"
+    },
+    {
+      "name": "rdk_x5_tray_cradle",
+      "stl_relpath": "original/rdk_x5_tray_cradle.stl",
+      "step_relpath": "step/rdk_x5_tray_cradle.step",
+      "extent_mm": [
+        98.0,
+        68.0,
+        10.0
+      ],
+      "volume_cm3": 24.23,
+      "faces": 4208,
+      "stl_sha256": "6614f641529174fc6a4f82af37f4dcc70bcd11713805fa39a94f8f45648e2bc8",
+      "step_sha256": "4b93a1a0997491dd48f4a4050f2018105237b540f6cb1f1260a496dc57d78f9e"
+    }
+  ],
+  "plates": [
+    {
+      "plate_num": 1,
+      "file": "plate/plate_01_calibration_and_gauges.stl",
+      "filament": "PETG",
+      "description": "No-support calibration & 30-min tolerance coupon (print first!)",
+      "part_count": 4,
+      "extent_mm": [
+        195.0,
+        94.0,
+        10.0
+      ],
+      "volume_cm3": 54.14,
+      "faces": 20202,
+      "sha256": "0520aa045e2d3b08ed9a696ef101cfa3b508f727d42d74ff27011c95493568b7",
+      "items": [
+        {
+          "name": "xlerobot_tolerance_coupon.stl",
+          "xmin": 0.0,
+          "xmax": 78.0,
+          "ymin": 0.0,
+          "ymax": 48.0,
+          "zmin": 0.0,
+          "zmax": 8.0
+        },
+        {
+          "name": "01_Gauge_0.stl",
+          "xmin": 88.0,
+          "xmax": 139.24,
+          "ymin": 0.0,
+          "ymax": 34.7,
+          "zmin": 0.0,
+          "zmax": 10.0
+        },
+        {
+          "name": "02_head_hf867_v2_coupon.stl",
+          "xmin": 150.0,
+          "xmax": 195.0,
+          "ymin": 0.0,
+          "ymax": 17.0,
+          "zmin": 0.0,
+          "zmax": 8.0
+        },
+        {
+          "name": "03_raskog_tube_gauge_16_19_20_22mm.stl",
+          "xmin": 0.0,
+          "xmax": 147.0,
+          "ymin": 60.0,
+          "ymax": 94.0,
+          "zmin": 0.0,
+          "zmax": 8.7
+        }
+      ]
+    },
+    {
+      "plate_num": 2,
+      "file": "plate/plate_02_armbase_rails.stl",
+      "filament": "PETG",
+      "description": "0.4.0 rear armbase left & right structural rails",
+      "part_count": 2,
+      "extent_mm": [
+        199.7,
+        178.44,
+        121.8
+      ],
+      "volume_cm3": 539.01,
+      "faces": 8536,
+      "sha256": "e010397e3ebf00a88c9489387d20e6e095dd5c092826f2ebfa2027eb0e0cda28",
+      "items": [
+        {
+          "name": "01_040_armbase_rail_left.stl",
+          "xmin": 0.0,
+          "xmax": 199.7,
+          "ymin": 0.0,
+          "ymax": 82.4,
+          "zmin": 0.0,
+          "zmax": 121.8
+        },
+        {
+          "name": "02_040_armbase_rail_right.stl",
+          "xmin": 0.0,
+          "xmax": 196.24,
+          "ymin": 96.0,
+          "ymax": 178.44,
+          "zmin": 0.0,
+          "zmax": 121.71
+        }
+      ]
+    },
+    {
+      "plate_num": 3,
+      "file": "plate/plate_03_armbase_spine_and_discs.stl",
+      "filament": "PETG",
+      "description": "0.4.0 center spine & left/right arm rotary discs",
+      "part_count": 3,
+      "extent_mm": [
+        232.0,
+        188.96,
+        150.5
+      ],
+      "volume_cm3": 467.02,
+      "faces": 7958,
+      "sha256": "355d35c34edb018dcd72a7a3769e76b6e92099050677c2635b61eb1579441e1f",
+      "items": [
+        {
+          "name": "02_040_armbase_rotary_disc_left.stl",
+          "xmin": 0.0,
+          "xmax": 110.0,
+          "ymin": 0.0,
+          "ymax": 110.0,
+          "zmin": 0.0,
+          "zmax": 12.6
+        },
+        {
+          "name": "03_040_armbase_rotary_disc_right.stl",
+          "xmin": 122.0,
+          "xmax": 232.0,
+          "ymin": 0.0,
+          "ymax": 110.0,
+          "zmin": 0.0,
+          "zmax": 12.6
+        },
+        {
+          "name": "01_040_armbase_spine_center.stl",
+          "xmin": 46.0,
+          "xmax": 186.0,
+          "ymin": 124.0,
+          "ymax": 188.96,
+          "zmin": 0.0,
+          "zmax": 150.5
+        }
+      ]
+    },
+    {
+      "plate_num": 4,
+      "file": "plate/plate_04_head_neck_pillar.stl",
+      "filament": "PETG",
+      "description": "0.4.0 head neck pillar (native 45-deg diagonal; use 6 mm outer brim)",
+      "part_count": 1,
+      "extent_mm": [
+        228.6,
+        230.96,
+        85.24
+      ],
+      "volume_cm3": 165.79,
+      "faces": 16868,
+      "sha256": "6fde0535996eff05345ea715749621043d5563719477125a680d21ea3d0e6ab9",
+      "items": [
+        {
+          "name": "01_040_head_neck_pillar.stl",
+          "xmin": 0.0,
+          "xmax": 228.6,
+          "ymin": 0.0,
+          "ymax": 230.96,
+          "zmin": 0.0,
+          "zmax": 85.24
+        }
+      ]
+    },
+    {
+      "plate_num": 5,
+      "file": "plate/plate_05_head_gimbal_and_rgbd_mounts.stl",
+      "filament": "PETG",
+      "description": "0.4.0 head gimbal, Gemini 335 & D435i RGB-D mounts, HF867 head/wrist mounts",
+      "part_count": 7,
+      "extent_mm": [
+        230.42,
+        173.0,
+        74.9
+      ],
+      "volume_cm3": 191.76,
+      "faces": 186392,
+      "sha256": "fe64f66f8dc68db1d0a33c4cffc34c34f5f37289d5912fbfe07bb18d9db0dc4a",
+      "items": [
+        {
+          "name": "01_040_head_gimbal_base.stl",
+          "xmin": 0.0,
+          "xmax": 62.0,
+          "ymin": 0.0,
+          "ymax": 64.6,
+          "zmin": 0.0,
+          "zmax": 59.7
+        },
+        {
+          "name": "04_wrist_hf867_mount_left.stl",
+          "xmin": 72.0,
+          "xmax": 146.42,
+          "ymin": 0.0,
+          "ymax": 57.21,
+          "zmin": 0.0,
+          "zmax": 45.0
+        },
+        {
+          "name": "05_wrist_hf867_mount_right.stl",
+          "xmin": 156.0,
+          "xmax": 230.42,
+          "ymin": 0.0,
+          "ymax": 57.21,
+          "zmin": 0.0,
+          "zmax": 45.0
+        },
+        {
+          "name": "gemini335_head_mount.stl",
+          "xmin": 0.0,
+          "xmax": 76.0,
+          "ymin": 76.0,
+          "ymax": 125.0,
+          "zmin": 0.0,
+          "zmax": 39.0
+        },
+        {
+          "name": "d435i_head_mount.stl",
+          "xmin": 88.0,
+          "xmax": 170.0,
+          "ymin": 76.0,
+          "ymax": 125.0,
+          "zmin": 0.0,
+          "zmax": 39.0
+        },
+        {
+          "name": "02_040_head_gimbal_yaw.stl",
+          "xmin": 182.0,
+          "xmax": 221.78,
+          "ymin": 76.0,
+          "ymax": 124.96,
+          "zmin": 0.0,
+          "zmax": 55.08
+        },
+        {
+          "name": "03_head_hf867_v2_gimbal040.stl",
+          "xmin": 0.0,
+          "xmax": 58.0,
+          "ymin": 138.0,
+          "ymax": 173.0,
+          "zmin": 0.0,
+          "zmax": 74.9
+        }
+      ]
+    },
+    {
+      "plate_num": 6,
+      "file": "plate/plate_06_follower_arm_left.stl",
+      "filament": "PETG",
+      "description": "Left SO-101 follower arm (8 links) + rigid Fin-ray jaw bases (2 pcs)",
+      "part_count": 10,
+      "extent_mm": [
+        233.5,
+        234.28,
+        87.0
+      ],
+      "volume_cm3": 538.13,
+      "faces": 130920,
+      "sha256": "51639096bcd01fc0d487da0606b12d3a111045011cef60e216f54369b3029159",
+      "items": [
+        {
+          "name": "01_Base_SO101.stl",
+          "xmin": 110.5,
+          "xmax": 221.43,
+          "ymin": 162.28,
+          "ymax": 234.28,
+          "zmin": 0.0,
+          "zmax": 87.0
+        },
+        {
+          "name": "02_Base_motor_holder_SO101.stl",
+          "xmin": 181.98,
+          "xmax": 229.62,
+          "ymin": 0.13,
+          "ymax": 80.33,
+          "zmin": 0.0,
+          "zmax": 31.4
+        },
+        {
+          "name": "03_Rotation_Pitch_SO101.stl",
+          "xmin": 1.93,
+          "xmax": 86.13,
+          "ymin": 174.2,
+          "ymax": 234.0,
+          "zmin": 0.0,
+          "zmax": 46.0
+        },
+        {
+          "name": "04_Motor_holder_SO101_Base.stl",
+          "xmin": 195.4,
+          "xmax": 233.5,
+          "ymin": 157.2,
+          "ymax": 212.28,
+          "zmin": 0.0,
+          "zmax": 28.0
+        },
+        {
+          "name": "05_Upper_arm_SO101.stl",
+          "xmin": 85.87,
+          "xmax": 228.02,
+          "ymin": 81.8,
+          "ymax": 149.1,
+          "zmin": 0.0,
+          "zmax": 24.5
+        },
+        {
+          "name": "06_Under_arm_SO101.stl",
+          "xmin": 0.0,
+          "xmax": 130.7,
+          "ymin": 57.22,
+          "ymax": 121.62,
+          "zmin": 0.0,
+          "zmax": 24.0
+        },
+        {
+          "name": "07_Motor_holder_SO101_Wrist.stl",
+          "xmin": 78.36,
+          "xmax": 134.75,
+          "ymin": 169.5,
+          "ymax": 206.4,
+          "zmin": 0.0,
+          "zmax": 28.0
+        },
+        {
+          "name": "08_Wrist_Roll_Pitch_SO101.stl",
+          "xmin": 13.61,
+          "xmax": 49.27,
+          "ymin": 127.88,
+          "ymax": 205.71,
+          "zmin": 0.0,
+          "zmax": 62.3
+        },
+        {
+          "name": "09_finray_jaw_fixed_base.stl",
+          "xmin": 2.09,
+          "xmax": 54.09,
+          "ymin": 0.0,
+          "ymax": 48.58,
+          "zmin": 0.0,
+          "zmax": 65.2
+        },
+        {
+          "name": "10_finray_jaw_moving_base.stl",
+          "xmin": 72.09,
+          "xmax": 108.75,
+          "ymin": 1.0,
+          "ymax": 49.0,
+          "zmin": 0.0,
+          "zmax": 20.33
+        }
+      ]
+    },
+    {
+      "plate_num": 7,
+      "file": "plate/plate_07_follower_arm_right.stl",
+      "filament": "PETG",
+      "description": "Right SO-101 follower arm (8 links) + rigid Fin-ray jaw bases (2 pcs)",
+      "part_count": 10,
+      "extent_mm": [
+        233.5,
+        234.28,
+        87.0
+      ],
+      "volume_cm3": 538.13,
+      "faces": 130920,
+      "sha256": "51639096bcd01fc0d487da0606b12d3a111045011cef60e216f54369b3029159",
+      "items": [
+        {
+          "name": "01_Base_SO101.stl",
+          "xmin": 110.5,
+          "xmax": 221.43,
+          "ymin": 162.28,
+          "ymax": 234.28,
+          "zmin": 0.0,
+          "zmax": 87.0
+        },
+        {
+          "name": "02_Base_motor_holder_SO101.stl",
+          "xmin": 181.98,
+          "xmax": 229.62,
+          "ymin": 0.13,
+          "ymax": 80.33,
+          "zmin": 0.0,
+          "zmax": 31.4
+        },
+        {
+          "name": "03_Rotation_Pitch_SO101.stl",
+          "xmin": 1.93,
+          "xmax": 86.13,
+          "ymin": 174.2,
+          "ymax": 234.0,
+          "zmin": 0.0,
+          "zmax": 46.0
+        },
+        {
+          "name": "04_Motor_holder_SO101_Base.stl",
+          "xmin": 195.4,
+          "xmax": 233.5,
+          "ymin": 157.2,
+          "ymax": 212.28,
+          "zmin": 0.0,
+          "zmax": 28.0
+        },
+        {
+          "name": "05_Upper_arm_SO101.stl",
+          "xmin": 85.87,
+          "xmax": 228.02,
+          "ymin": 81.8,
+          "ymax": 149.1,
+          "zmin": 0.0,
+          "zmax": 24.5
+        },
+        {
+          "name": "06_Under_arm_SO101.stl",
+          "xmin": 0.0,
+          "xmax": 130.7,
+          "ymin": 57.22,
+          "ymax": 121.62,
+          "zmin": 0.0,
+          "zmax": 24.0
+        },
+        {
+          "name": "07_Motor_holder_SO101_Wrist.stl",
+          "xmin": 78.36,
+          "xmax": 134.75,
+          "ymin": 169.5,
+          "ymax": 206.4,
+          "zmin": 0.0,
+          "zmax": 28.0
+        },
+        {
+          "name": "08_Wrist_Roll_Pitch_SO101.stl",
+          "xmin": 13.61,
+          "xmax": 49.27,
+          "ymin": 127.88,
+          "ymax": 205.71,
+          "zmin": 0.0,
+          "zmax": 62.3
+        },
+        {
+          "name": "09_finray_jaw_fixed_base.stl",
+          "xmin": 2.09,
+          "xmax": 54.09,
+          "ymin": 0.0,
+          "ymax": 48.58,
+          "zmin": 0.0,
+          "zmax": 65.2
+        },
+        {
+          "name": "10_finray_jaw_moving_base.stl",
+          "xmin": 72.09,
+          "xmax": 108.75,
+          "ymin": 1.0,
+          "ymax": 49.0,
+          "zmin": 0.0,
+          "zmax": 20.33
+        }
+      ]
+    },
+    {
+      "plate_num": 8,
+      "file": "plate/plate_08_tpu95a_finray_fingers.stl",
+      "filament": "TPU 95A",
+      "description": "4x TPU 95A Fin-ray soft gripper fingers (isolated spool, no support, no brim)",
+      "part_count": 4,
+      "extent_mm": [
+        67.18,
+        144.19,
+        24.06
+      ],
+      "volume_cm3": 40.85,
+      "faces": 13920,
+      "sha256": "80cdf8b2debde2c97957de9b6560855cd686906a3690fbdf713ca80d7c6e5f71",
+      "items": [
+        {
+          "name": "01_finray_finger_tpu95a_L1.stl",
+          "xmin": 0.0,
+          "xmax": 67.18,
+          "ymin": 0.0,
+          "ymax": 24.19,
+          "zmin": 0.0,
+          "zmax": 24.06
+        },
+        {
+          "name": "02_finray_finger_tpu95a_L2.stl",
+          "xmin": 0.0,
+          "xmax": 67.18,
+          "ymin": 40.0,
+          "ymax": 64.19,
+          "zmin": 0.0,
+          "zmax": 24.06
+        },
+        {
+          "name": "03_finray_finger_tpu95a_R1.stl",
+          "xmin": 0.0,
+          "xmax": 67.18,
+          "ymin": 80.0,
+          "ymax": 104.19,
+          "zmin": 0.0,
+          "zmax": 24.06
+        },
+        {
+          "name": "04_finray_finger_tpu95a_R2.stl",
+          "xmin": 0.0,
+          "xmax": 67.18,
+          "ymin": 120.0,
+          "ymax": 144.19,
+          "zmin": 0.0,
+          "zmax": 24.06
+        }
+      ]
+    },
+    {
+      "plate_num": 9,
+      "file": "plate/plate_09_leader_arm_second.stl",
+      "filament": "PETG",
+      "description": "SO-101 teleoperation leader arm (11 links; print 1x if reusing S1 leader or 2x for dual)",
+      "part_count": 11,
+      "extent_mm": [
+        228.23,
+        230.21,
+        88.12
+      ],
+      "volume_cm3": 605.49,
+      "faces": 98854,
+      "sha256": "afd2b352be672408f5bdaa3a8a97b278815e86a541b7a6c87d50d5cdd7f1d07e",
+      "items": [
+        {
+          "name": "01_Base_SO101.stl",
+          "xmin": 106.94,
+          "xmax": 217.87,
+          "ymin": 156.25,
+          "ymax": 228.25,
+          "zmin": 0.0,
+          "zmax": 87.0
+        },
+        {
+          "name": "02_Base_motor_holder_SO101.stl",
+          "xmin": 177.01,
+          "xmax": 224.65,
+          "ymin": 0.0,
+          "ymax": 80.2,
+          "zmin": 0.0,
+          "zmax": 31.4
+        },
+        {
+          "name": "03_Rotation_Pitch_SO101.stl",
+          "xmin": 2.68,
+          "xmax": 86.88,
+          "ymin": 170.41,
+          "ymax": 230.21,
+          "zmin": 0.0,
+          "zmax": 46.0
+        },
+        {
+          "name": "04_Motor_holder_SO101_Base.stl",
+          "xmin": 190.13,
+          "xmax": 228.23,
+          "ymin": 151.77,
+          "ymax": 206.85,
+          "zmin": 0.0,
+          "zmax": 28.0
+        },
+        {
+          "name": "05_Upper_arm_SO101.stl",
+          "xmin": 83.22,
+          "xmax": 225.37,
+          "ymin": 79.37,
+          "ymax": 146.67,
+          "zmin": 0.0,
+          "zmax": 24.5
+        },
+        {
+          "name": "06_Under_arm_SO101.stl",
+          "xmin": 0.0,
+          "xmax": 130.7,
+          "ymin": 56.01,
+          "ymax": 120.41,
+          "zmin": 0.0,
+          "zmax": 24.0
+        },
+        {
+          "name": "07_Motor_holder_SO101_Wrist.stl",
+          "xmin": 76.9,
+          "xmax": 133.29,
+          "ymin": 163.93,
+          "ymax": 200.83,
+          "zmin": 0.0,
+          "zmax": 28.0
+        },
+        {
+          "name": "08_Wrist_Roll_Pitch_SO101.stl",
+          "xmin": 14.81,
+          "xmax": 50.47,
+          "ymin": 122.24,
+          "ymax": 200.07,
+          "zmin": 0.0,
+          "zmax": 62.3
+        },
+        {
+          "name": "09_Wrist_Roll_SO101.stl",
+          "xmin": 7.86,
+          "xmax": 50.71,
+          "ymin": 7.09,
+          "ymax": 59.09,
+          "zmin": 0.0,
+          "zmax": 65.2
+        },
+        {
+          "name": "10_Handle_SO101.stl",
+          "xmin": 66.05,
+          "xmax": 126.11,
+          "ymin": 23.01,
+          "ymax": 48.01,
+          "zmin": 0.0,
+          "zmax": 88.12
+        },
+        {
+          "name": "11_Trigger_SO101.stl",
+          "xmin": 141.6,
+          "xmax": 170.45,
+          "ymin": 11.94,
+          "ymax": 76.98,
+          "zmin": 0.0,
+          "zmax": 32.0
+        }
+      ]
+    },
+    {
+      "plate_num": 10,
+      "file": "plate/plate_10_compute_power_and_estop.stl",
+      "filament": "PETG",
+      "description": "RDK X5 cradle, 20A E-stop bracket, DDSM HAT mount, 3x bus servo mounts, 4x cable clips",
+      "part_count": 10,
+      "extent_mm": [
+        227.5,
+        176.0,
+        28.0
+      ],
+      "volume_cm3": 147.56,
+      "faces": 36752,
+      "sha256": "e4adaa0dcc110f9e60f8c41598e8554323dc4c8530354fa0b4c075cac2dc23bd",
+      "items": [
+        {
+          "name": "rdk_x5_tray_cradle.stl",
+          "xmin": 0.0,
+          "xmax": 98.0,
+          "ymin": 0.0,
+          "ymax": 68.0,
+          "zmin": 0.0,
+          "zmax": 10.0
+        },
+        {
+          "name": "09_ddsm_driver_hat_a_mount.stl",
+          "xmin": 112.0,
+          "xmax": 208.0,
+          "ymin": 0.0,
+          "ymax": 68.0,
+          "zmin": 0.0,
+          "zmax": 9.2
+        },
+        {
+          "name": "estop_20a_bracket.stl",
+          "xmin": 0.0,
+          "xmax": 60.0,
+          "ymin": 80.0,
+          "ymax": 167.0,
+          "zmin": 0.0,
+          "zmax": 28.0
+        },
+        {
+          "name": "06_waveshare_bus_mount_1.stl",
+          "xmin": 72.0,
+          "xmax": 123.0,
+          "ymin": 80.0,
+          "ymax": 122.0,
+          "zmin": 0.0,
+          "zmax": 7.6
+        },
+        {
+          "name": "07_waveshare_bus_mount_2.stl",
+          "xmin": 134.0,
+          "xmax": 185.0,
+          "ymin": 80.0,
+          "ymax": 122.0,
+          "zmin": 0.0,
+          "zmax": 7.6
+        },
+        {
+          "name": "08_waveshare_bus_mount_3.stl",
+          "xmin": 72.0,
+          "xmax": 123.0,
+          "ymin": 134.0,
+          "ymax": 176.0,
+          "zmin": 0.0,
+          "zmax": 7.6
+        },
+        {
+          "name": "10_ddsm_2040_cable_clip_1.stl",
+          "xmin": 134.0,
+          "xmax": 149.5,
+          "ymin": 134.0,
+          "ymax": 158.0,
+          "zmin": 0.0,
+          "zmax": 16.0
+        },
+        {
+          "name": "11_ddsm_2040_cable_clip_2.stl",
+          "xmin": 160.0,
+          "xmax": 175.5,
+          "ymin": 134.0,
+          "ymax": 158.0,
+          "zmin": 0.0,
+          "zmax": 16.0
+        },
+        {
+          "name": "12_ddsm_2040_cable_clip_3.stl",
+          "xmin": 186.0,
+          "xmax": 201.5,
+          "ymin": 134.0,
+          "ymax": 158.0,
+          "zmin": 0.0,
+          "zmax": 16.0
+        },
+        {
+          "name": "13_ddsm_2040_cable_clip_4.stl",
+          "xmin": 212.0,
+          "xmax": 227.5,
+          "ymin": 134.0,
+          "ymax": 158.0,
+          "zmin": 0.0,
+          "zmax": 16.0
+        }
+      ]
+    },
+    {
+      "plate_num": 11,
+      "file": "plate/plate_11_hri_screen_and_audio.stl",
+      "filament": "PETG",
+      "description": "Ultra HRI pack: front +15-deg 4\"C/rear 5\"H neck collar, XVF3800 tray & fallback neck shelf",
+      "part_count": 3,
+      "extent_mm": [
+        238.0,
+        236.0,
+        42.0
+      ],
+      "volume_cm3": 215.45,
+      "faces": 10250,
+      "sha256": "18ecc05eab11b46cf36b85338979f8d7ca95c0e955c3a618d5248a912e32269c",
+      "items": [
+        {
+          "name": "xvf3800_tray_mount.stl",
+          "xmin": 0.0,
+          "xmax": 116.46,
+          "ymin": 0.0,
+          "ymax": 122.27,
+          "zmin": 0.0,
+          "zmax": 16.0
+        },
+        {
+          "name": "neck_collar_symmetric_front15_4c_rear_5h.stl",
+          "xmin": 140.0,
+          "xmax": 212.0,
+          "ymin": 0.0,
+          "ymax": 89.0,
+          "zmin": 0.0,
+          "zmax": 40.0
+        },
+        {
+          "name": "xvf3800_neck_fallback_mount.stl",
+          "xmin": 127.0,
+          "xmax": 238.0,
+          "ymin": 117.0,
+          "ymax": 236.0,
+          "zmin": 0.0,
+          "zmax": 42.0
+        }
+      ]
+    }
+  ]
+}
